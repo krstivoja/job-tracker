@@ -2,6 +2,12 @@
 
 A Chrome extension that helps job seekers track their applications and prevents duplicate submissions by integrating with Google Sheets as a backend database.
 
+## Demo
+
+[![Watch the demo](https://img.youtube.com/vi/g7FvnvedE44/maxresdefault.jpg)](https://youtu.be/g7FvnvedE44)
+
+## Screenshots
+
 ![Extension Popup](screenshoot-1.png)
 ![Google Sheet Backend](screenshoot-2.png)
 
