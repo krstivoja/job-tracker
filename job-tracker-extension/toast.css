@@ -1,0 +1,42 @@
+#jt-toast {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  max-width: min(840px, calc(100vw - 64px));
+  background: #b61818;
+  color: white;
+  padding: 24px 80px 24px 28px;
+  border-radius: 8px;
+  font: 28px/1.4 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-weight: 600;
+  z-index: 2147483647;
+  transform: translateY(20px);
+  opacity: 0;
+  transition: opacity 180ms ease, transform 180ms ease;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  white-space: pre-wrap;
+  min-width: 500px;
+}
+#jt-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+#jt-toast-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  background: #333;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+}
+#jt-toast-close:hover {
+  background: #ff4444;
+}

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Job Tracker → Google Sheet",
+  "version": "1.0.0",
+  "description": "Track job applications and alert when a page is already in your tracker.",
+  "permissions": ["activeTab", "storage", "alarms", "scripting"],
+  "host_permissions": ["https://script.google.com/*"],
+  "background": { "service_worker": "service_worker.js" },
+  "action": {
+    "default_title": "Save Job Application",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "css": ["toast.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
